@@ -1,0 +1,9 @@
+{
+  "generic": {
+    "copyright": "Copyright (c) 2026 Kilgannon2113",
+    "original-url": "https://github.com/Kilgannon2113/FFXI-StreamController",
+    "license": "MIT",
+    "license-url": "https://opensource.org/licenses/MIT",
+    "description": "FFXI command and sequence execution plugin for StreamController."
+  }
+}
