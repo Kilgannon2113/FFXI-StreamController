@@ -52,7 +52,6 @@ Every action supports character targeting.
 | Target     | Description                                               |
 | ---------- | --------------------------------------------------------- |
 | `@focus`   | Sends the command to the currently focused FFXI client    |
-| `@main`    | Sends the command to the designated main/server character |
 | `@all`     | Sends the command to all connected characters             |
 | `Charname` | Sends the command to a specific character                 |
 
@@ -66,7 +65,7 @@ Sends a single command to Windower when pressed.
 
 | Setting   | Description                                                    |
 | --------- | -------------------------------------------------------------- |
-| Character | (Optional) Target character name, `@focus`, `@main`, or `@all` |
+| Character | (Optional) Target character name, `@focus`, or `@all`          |
 | Command   | The Windower command to execute                                |
 
 **Examples:**
