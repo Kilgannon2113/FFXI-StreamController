@@ -1,3 +1,6 @@
+## Not maintained due to no longer using streamcontroller.
+
+
 # FFXI StreamController
 
 Control Final Fantasy XI through StreamController. Send commands directly to Windower with the press of a button.
